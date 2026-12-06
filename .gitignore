@@ -1,0 +1,9 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+.vercel
+.DS_Store
+# the raw clips are large and not needed by the site at runtime
+source-clips/*.mp4
