@@ -10,15 +10,15 @@ const C = 2 * Math.PI * 240;
 
 export function initJourney() {
   const svg = $('#dial'); svg.innerHTML = '';
-  svg.append(el('circle', { cx: 300, cy: 300, r: 240, fill: 'none', stroke: 'rgba(10,11,15,.22)', 'stroke-width': 2 }));
+  svg.append(el('circle', { cx: 300, cy: 300, r: 240, fill: 'none', stroke: 'rgba(23,23,23,.22)', 'stroke-width': 2 }));
   svg.append(el('circle', { id: 'dialArc', cx: 300, cy: 300, r: 240, fill: 'none', stroke: '#ffffff', 'stroke-width': 7, 'stroke-linecap': 'round', transform: 'rotate(-90 300 300)', 'stroke-dasharray': C, 'stroke-dashoffset': C }));
   for (let i = 0; i < SPAN * 4; i++) {
     const a = (i / (SPAN * 4)) * Math.PI * 2 - Math.PI / 2, major = i % 4 === 0, r1 = major ? 214 : 226, r2 = 240 - 4;
-    svg.append(el('line', { x1: 300 + Math.cos(a) * r1, y1: 300 + Math.sin(a) * r1, x2: 300 + Math.cos(a) * r2, y2: 300 + Math.sin(a) * r2, stroke: '#0a0b0f', 'stroke-width': major ? 2.4 : 1.2, opacity: major ? 1 : 0.55 }));
-    if (major) { const t = el('text', { x: 300 + Math.cos(a) * 276, y: 300 + Math.sin(a) * 276 + 4, 'text-anchor': 'middle', 'font-family': 'Space Mono, monospace', 'font-size': 14, 'letter-spacing': '1.5', fill: '#0a0b0f' }); t.textContent = Y0 + i / 4; svg.append(t); }
+    svg.append(el('line', { x1: 300 + Math.cos(a) * r1, y1: 300 + Math.sin(a) * r1, x2: 300 + Math.cos(a) * r2, y2: 300 + Math.sin(a) * r2, stroke: '#171717', 'stroke-width': major ? 2.4 : 1.2, opacity: major ? 1 : 0.55 }));
+    if (major) { const t = el('text', { x: 300 + Math.cos(a) * 276, y: 300 + Math.sin(a) * 276 + 4, 'text-anchor': 'middle', 'font-family': 'Space Mono, monospace', 'font-size': 14, 'letter-spacing': '1.5', fill: '#171717' }); t.textContent = Y0 + i / 4; svg.append(t); }
   }
   const hand = el('g', { id: 'dialHand' });
-  hand.append(el('line', { x1: 300, y1: 300, x2: 300, y2: 70, stroke: '#0a0b0f', 'stroke-width': 4, 'stroke-linecap': 'round' }), el('circle', { cx: 300, cy: 66, r: 9, fill: '#0a0b0f' }), el('circle', { cx: 300, cy: 300, r: 12, fill: '#0a0b0f' }));
+  hand.append(el('line', { x1: 300, y1: 300, x2: 300, y2: 70, stroke: '#171717', 'stroke-width': 4, 'stroke-linecap': 'round' }), el('circle', { cx: 300, cy: 66, r: 9, fill: '#171717' }), el('circle', { cx: 300, cy: 300, r: 12, fill: '#171717' }));
   svg.append(hand);
   const box = $('#jText'); box.innerHTML = '';
   JOURNEY.forEach((m) => { const d = document.createElement('div'); d.className = 'jt'; d.innerHTML = `<p class="mono j-period">${m.period}</p><h3 class="j-title">${m.title}</h3><p class="j-place">${m.place}</p><p class="j-line">${m.line}</p>`; box.appendChild(d); });

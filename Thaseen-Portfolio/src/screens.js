@@ -1,8 +1,8 @@
 // Eight generated motion screens. Each draws a looping scene into a 2D canvas.
 // Palette: black / white / blazer blue only.
 const C = {
-  bg: '#0a0b0f', panel: '#11141b', line: 'rgba(244,244,242,.14)', dim: '#9a9ca3',
-  txt: '#f4f4f2', b: '#84afe5', bb: '#8fbaf0', bl: '#a3c4f1', bm: '#4f88d8', bd: '#2f66b8',
+  bg: '#171717', panel: '#1f1f1f', line: 'rgba(244,244,242,.14)', dim: '#9a9ca3',
+  txt: '#f4f4f2', b: '#FFF21A', bb: '#FFF21A', bl: '#FFF21A', bm: '#A66BFF', bd: '#A66BFF',
 };
 const mono = (s) => `${s}px "Space Mono", monospace`;
 const TAU = Math.PI * 2;
@@ -10,7 +10,7 @@ const TAU = Math.PI * 2;
 function frame(g, w, h) {
   g.fillStyle = C.bg; g.fillRect(0, 0, w, h);
   const gr = g.createLinearGradient(0, 0, w, h);
-  gr.addColorStop(0, 'rgba(79,136,216,.16)'); gr.addColorStop(1, 'rgba(47,102,184,0)');
+  gr.addColorStop(0, 'rgba(166,107,255,.16)'); gr.addColorStop(1, 'rgba(166,107,255,0)');
   g.fillStyle = gr; g.fillRect(0, 0, w, h);
 }
 function tag(g, w, h, text) {
@@ -25,7 +25,7 @@ function robot(g, w, h, t) {
   const bx = w * 0.3, by = h * 0.86, L1 = h * 0.36, L2 = h * 0.3;
   const px = w * 0.62 + Math.cos(t * 1.1) * w * 0.16, py = h * 0.42 + Math.sin(t * 2.2) * h * 0.1;
   // taught path
-  g.strokeStyle = 'rgba(132,175,229,.35)'; g.setLineDash([6, 8]); g.lineWidth = 2; g.beginPath();
+  g.strokeStyle = 'rgba(255,242,26,.35)'; g.setLineDash([6, 8]); g.lineWidth = 2; g.beginPath();
   for (let i = 0; i <= 64; i++) { const a = (i / 64) * TAU; const x = w * 0.62 + Math.cos(a) * w * 0.16, y = h * 0.42 + Math.sin(a * 2) * h * 0.1; i ? g.lineTo(x, y) : g.moveTo(x, y); }
   g.stroke(); g.setLineDash([]);
   // 2-link IK
@@ -53,7 +53,7 @@ function gcode(g, w, h, t) {
   for (let i = -1; i < 11; i++) {
     const idx = (base + i) % GCODE.length, y = h * 0.2 + (i - off) * lh;
     const active = i === 4;
-    if (active) { g.fillStyle = 'rgba(132,175,229,.18)'; g.fillRect(w * 0.03, y - lh / 2, w * 0.94, lh); }
+    if (active) { g.fillStyle = 'rgba(255,242,26,.18)'; g.fillRect(w * 0.03, y - lh / 2, w * 0.94, lh); }
     g.fillStyle = C.dim; g.fillText(String(((base + i) * 5 % 9990) + 10).padStart(4, '0'), w * 0.05, y);
     g.fillStyle = active ? C.bb : C.txt; g.fillText(GCODE[idx], w * 0.17, y);
   }

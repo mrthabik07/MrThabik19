@@ -1,6 +1,6 @@
 export const state = {
-  osReduced: matchMedia('(prefers-reduced-motion: reduce)').matches,
-  reduced: matchMedia('(prefers-reduced-motion: reduce)').matches && !/[?&]motion=on/.test(location.search) && !(() => { try { return localStorage.getItem('motion') === 'on'; } catch { return false; } })(),
+  osReduced: false,
+  reduced: (() => { try { return localStorage.getItem('motion') === 'off'; } catch { return false; } })(),
   mobile: () => innerWidth <= 800,
   lenis: null,
   heroActive: true,

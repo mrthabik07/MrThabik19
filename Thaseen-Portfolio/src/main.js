@@ -98,14 +98,9 @@ async function start() {
   let tm;
   addEventListener('resize', () => { clearTimeout(tm); tm = setTimeout(() => { if (Math.abs(innerWidth - lastW) < 2 && innerWidth <= 800) return; const y = scrollY / (document.documentElement.scrollHeight || 1); ctx.revert(); build(); }, 250); });
 }
-if (state.reduced) {
-  const b = document.createElement('button'); b.className = 'motion-btn'; b.type = 'button';
-  b.textContent = 'Animations are off (your device setting). Turn on';
-  b.addEventListener('click', () => { try { localStorage.setItem('motion', 'on'); } catch {} location.reload(); });
-  document.body.appendChild(b);
-} else if (state.osReduced) {
-  const b = document.createElement('button'); b.className = 'motion-btn small'; b.type = 'button'; b.textContent = 'Turn animations off';
-  b.addEventListener('click', () => { try { localStorage.removeItem('motion'); } catch {} location.href = location.pathname; });
-  document.body.appendChild(b);
+{
+  const b = document.getElementById('motionToggle');
+  b.textContent = state.reduced ? 'Turn animations on' : 'Reduce motion';
+  b.addEventListener('click', () => { try { state.reduced ? localStorage.removeItem('motion') : localStorage.setItem('motion', 'off'); } catch {} location.href = location.pathname; });
 }
 start();

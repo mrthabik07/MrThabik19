@@ -8,9 +8,9 @@ let W = 0, H = 0, dpr = 1, balls = [], active = false, started = false, acc = 0;
 const ptr = { x: -999, y: -999, vx: 0, vy: 0, down: false, drag: null, over: false, type: 'mouse' };
 const STEP = 1 / 60, E = 0.38;
 const TONES = {
-  k: { fill: ['#4a4e59', '#14161c', '#07080c'], text: '#f4f4f2', edge: 'rgba(0,0,0,0)' },
-  b: { fill: ['#c6dbf6', '#84afe5', '#4f88d8'], text: '#07080c', edge: 'rgba(0,0,0,0)' },
-  w: { fill: ['#ffffff', '#fbfbfa', '#e3e7ee'], text: '#0a0b0f', edge: 'rgba(10,11,15,.28)' },
+  k: { fill: ['#5a5a5a', '#2b2b2b', '#171717'], text: '#f4f4f2', edge: 'rgba(0,0,0,0)' },
+  b: { fill: ['#d9bcff', '#A66BFF', '#8a4de6'], text: '#171717', edge: 'rgba(0,0,0,0)' },
+  w: { fill: ['#ffffff', '#fbfbfa', '#e3e7ee'], text: '#171717', edge: 'rgba(23,23,23,.28)' },
 };
 
 function measure() {
