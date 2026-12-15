@@ -1,0 +1,17 @@
+# Thaseen Shabik N (Mr.Thabik)
+
+> Portfolio of Thaseen Shabik N, also known as Mr.Thabik: Electrical and Electronics Engineering diploma holder and Shift In-Charge in high-pressure die casting (HPDC) at TVS Sundaram-Clayton, Chennai. Based in Dindigul, Tamil Nadu, India.
+
+## About
+- Role: Shift In-Charge, Online Production Engineering Department (OPED), TVS Sundaram-Clayton Limited, Oragadam Plant, Chennai (May 2025 to August 2026). Leads a shift team of 26 across Plant 1 and Plant 2.
+- Skills: FANUC and ABB robot programming (teach pendant), VMC programming (G-code, M-code, tool offsets), cycle time improvement, 5S, workplace safety, SEE Electrical CAD, eSim, Arduino.
+- Education: Diploma in Electrical and Electronics Engineering, Government Polytechnic College, Usilampatti, 2022 to 2025, 78% (First Class with Distinction).
+- Project: Hybrid Power System with Renewable Energy Resources (solar PV and wind turbine, 150W MOSFET inverter, Arduino monitoring).
+- Certifications: BSNL Industrial Internship (2024), eSim Circuit Simulation (IIT Bombay, 2025), Naan Mudhalvan (Government of Tamil Nadu, with Microsoft and Infispark, 2024).
+
+## Links
+- [Portfolio](https://mrthabik19.thaseenshabik.in/)
+- [Resume (PDF)](https://mrthabik19.thaseenshabik.in/Thaseen-Shabik-Resume.pdf)
+- [GitHub](https://github.com/mrthabik)
+- [LinkedIn](https://in.linkedin.com/in/thaseen-shabik-4347a92a8)
+- Email: shabikthaseen514@gmail.com
