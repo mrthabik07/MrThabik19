@@ -69,7 +69,7 @@ em { font-style: italic; color: var(--blue); }
 .hero-shade { position: absolute; inset: 0; background: radial-gradient(ellipse 70% 70% at 55% 48%, transparent 25%, rgba(23,23,23,.4) 72%, rgba(23,23,23,.85) 100%), linear-gradient(180deg, rgba(23,23,23,.55), transparent 22%, transparent 60%, rgba(23,23,23,.85)); pointer-events: none; }
 .portrait { position: absolute; bottom: 0; left: 56%; transform: translateX(-50%); height: calc(var(--vh) * 88); width: auto; max-width: none; z-index: 3; -webkit-mask-image: linear-gradient(90deg, transparent, #000 13%, #000 87%, transparent); mask-image: linear-gradient(90deg, transparent, #000 13%, #000 87%, transparent); }
 .hero-left { position: absolute; left: var(--pad); top: 50%; transform: translateY(-54%); z-index: 5; display: grid; gap: 22px; justify-items: start; max-width: 55vw; }
-.hero-hi { color: var(--blue); }
+.hero-hi { color: var(--blue); text-transform: none; margin: 0; font-weight: 400; font-size: inherit; letter-spacing: inherit; } .hero-hi span { color: #f1f1f1; opacity: .9; text-transform: none; }
 .hero-title { font-size: clamp(38px, 4.5vw, 64px); }
 .mask { display: block; overflow: hidden; padding-bottom: .12em; margin-bottom: -.12em; }
 .mask .line { display: block; }
