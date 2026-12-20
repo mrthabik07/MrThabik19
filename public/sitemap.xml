@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mrthabik19.thaseenshabik.in/</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://mrthabik19.thaseenshabik.in/Thaseen-Shabik-Resume.pdf</loc><lastmod>2026-12-11</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://mrthabik19.thaseenshabik.in/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://mrthabik19.thaseenshabik.in/face-square.jpg</image:loc><image:title>Thaseen Shabik N (Mr.Thabik19)</image:title><image:caption>Portrait of Thaseen Shabik N, Shift In-Charge DEEE Engineer, also known as Mr.Thabik19</image:caption></image:image>
+    <image:image><image:loc>https://mrthabik19.thaseenshabik.in/og.jpg</image:loc><image:title>Mr.Thabik19 portfolio preview</image:title></image:image>
+  </url>
+  <url><loc>https://mrthabik19.thaseenshabik.in/Thaseen-Shabik-Resume.pdf</loc><lastmod>2026-12-20</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>

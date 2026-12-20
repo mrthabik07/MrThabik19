@@ -34,5 +34,21 @@ User-agent: xAI-Bot
 Allow: /
 User-agent: GrokBot
 Allow: /
+User-agent: Googlebot-Image
+Allow: /
+User-agent: BingPreview
+Allow: /
+User-agent: Amazonbot
+Allow: /
+User-agent: Meta-ExternalAgent
+Allow: /
+User-agent: MistralAI-User
+Allow: /
+User-agent: YouBot
+Allow: /
+User-agent: cohere-ai
+Allow: /
+User-agent: CCBot
+Allow: /
 
 Sitemap: https://mrthabik19.thaseenshabik.in/sitemap.xml
