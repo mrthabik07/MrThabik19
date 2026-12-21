@@ -273,3 +273,7 @@ em { font-style: italic; color: var(--blue); }
 .fact h3 { font-family: var(--serif); font-weight: 400; font-size: clamp(19px, 1.7vw, 24px); letter-spacing: -.01em; color: var(--white); margin: 0 0 8px; line-height: 1.2; }
 .fact p { margin: 0; color: #c9cbd0; font-size: 15px; line-height: 1.65; }
 @media (max-width: 760px) { .qfacts-grid { grid-template-columns: 1fr; } }
+.qfacts-head { display: flex; align-items: center; gap: clamp(18px, 3vw, 40px); margin-bottom: clamp(24px, 4vw, 44px); }
+.qfacts-head h2 { margin-bottom: 0; }
+.qfacts-photo { flex: none; width: clamp(96px, 13vw, 168px); height: clamp(96px, 13vw, 168px); border-radius: 50%; object-fit: cover; object-position: 50% 45%; border: 3px solid var(--blue); box-shadow: 0 0 0 6px rgba(166,107,255,.28); background: #A66BFF; }
+@media (max-width: 560px) { .qfacts-head { flex-direction: column; align-items: flex-start; } .qfacts-photo { width: 112px; height: 112px; } }
